@@ -1,0 +1,14 @@
+# Ignore npm package lock files and repositories recursively
+**/package-lock.json
+**/yarn.lock
+**/node_modules/
+**/coverage/
+
+# Ignore eventual .env and secrets
+**/.env
+
+# Ignore postgres
+**/postgres
+
+# Ignore coverage 
+**/coverage/

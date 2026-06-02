@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "@prisma/client": "^5.5.2",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "helmet": "^7.0.0",
+    "http-proxy-middleware": "^2.0.6",
+    "jest-extended": "^3.2.4",
+    "jest-mock": "^29.7.0",
+    "nodemailer": "^6.9.7",
+    "nodemon": "^3.0.1",
+    "passport": "^0.6.0",
+    "passport-saml": "^3.2.4",
+    "prisma": "^5.5.2"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test:unit": "npx jest --runInBand --coverage --coverageDirectory=coverage/coverage_unit --colors proposals.unit.test.js --config=jest.config.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-coverage-badges": "^1.0.0",
+    "supertest": "^6.3.3"
+  }
+}

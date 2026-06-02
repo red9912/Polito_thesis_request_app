@@ -1,0 +1,18 @@
+
+.navbar-orange {
+    background-color: #ff6600; /* Arancione scuro */
+  }
+
+  .nascondi {
+    display: none;
+  }
+
+  .ml-3 {
+    margin-left: 20px; /* O qualsiasi altra spaziatura desiderata */
+  }
+
+  .custom-padding {
+    padding-left: 40px; /* Sostituisci con il valore di padding desiderato */
+    padding-right: 40px; /* Sostituisci con il valore di padding desiderato */
+    padding-top: 20px; /* Sostituisci con il valore di padding desiderato */
+  }
